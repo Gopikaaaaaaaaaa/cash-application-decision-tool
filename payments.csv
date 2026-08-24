@@ -1,0 +1,9 @@
+payment_id,customer,amount,payment_date,status,ai_confidence
+PAY-001,Nova Systems,75000,21 Aug 2026,Matched,96
+PAY-002,Apex Devices,42000,21 Aug 2026,Review,91
+PAY-003,BluePeak LLC,80000,20 Aug 2026,Unmatched,34
+PAY-004,Orion Retail,120000,20 Aug 2026,Matched,98
+PAY-005,Delta Traders,55000,19 Aug 2026,Review,62
+PAY-006,Apex Devices,42000,19 Aug 2026,Unmatched,28
+PAY-007,Zenith Corp,60000,18 Aug 2026,Matched,93
+PAY-008,Nova Systems,75000,18 Aug 2026,Review,76

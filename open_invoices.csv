@@ -1,0 +1,4 @@
+invoice_id,customer,amount,due_date,status
+INV-310,Apex Devices Pvt Ltd,42000,25 Aug 2026,Open
+INV-311,Apex Devices Ltd,42000,28 Aug 2026,Open
+INV-298,Apex Global,40000,24 Aug 2026,Open
